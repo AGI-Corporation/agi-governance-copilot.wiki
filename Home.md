@@ -30,12 +30,20 @@ Step-by-step guides for developers and DAO stewards to deploy the copilot for th
 - [Configuring DAO Rules](Deployment#configuration)
 - [CLI Reference](Deployment#cli)
 
+### [API Reference](API-Reference)
+Technical documentation for the core classes, modules, and Pydantic models.
+- [GovernanceCopilot Class](API-Reference#governancecopilot-class)
+- [FiduciaryShield Module](API-Reference#fiduciaryshield-module)
+- [ImpactSnapshot Schema](API-Reference#impactsnapshot-schema)
+
 ---
 
-## 🤝 Project Vision
-The AGI Governance Copilot aims to be the standard fiduciary layer for the agentic web. As AI agents begin to manage more of the world's digital resources, we provide the institutional "checks and balances" required to keep these systems accountable to human values and public-benefit mandates.
-
+## 🏆 Hackathon & Vision
 Built by [AGI Corporation](https://github.com/AGI-Corporation) for the [GCC Agentic Public Goods Hackathon](https://github.com/gcc-foundation/gcc-openclaw-grants).
 
+- **Submission Issue**: [[Hackathon Submission] AGI Governance Copilot](https://github.com/gcc-foundation/gcc-openclaw-grants/issues/17)
+- **Project Vision**: To be the standard fiduciary layer for the agentic web, ensuring AI agents remain accountable to human values and public-benefit mandates.
+
 ---
+
 *For general project overview, please refer to the [README](https://github.com/AGI-Corporation/agi-governance-copilot/blob/main/README.md).*
