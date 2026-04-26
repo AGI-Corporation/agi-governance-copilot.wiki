@@ -10,24 +10,35 @@ The **AGI Governance Copilot** is a high-assurance agentic layer designed to ove
 
 ## 🗺️ Navigation
 
-### Core Frameworks
-*   **[Institutional AGI](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Institutional-AGI)**: The foundational blueprint for multi-agent governance.
-*   **[Fiduciary Shield](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Fiduciary-Shield)**: Safety and compliance guardrails for agentic actions.
-*   **[MIKE OGI Framework](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/MIKE-OGI-Framework)**: The Route.X technical blueprint and persona orchestration.
+### 🏗️ Core Architecture
+*   **[Technical Engine (AGI Corp)](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Architecture)**: Modular cognitive architecture (OGI Framework).
+*   **[4-Layer Interoperability Stack](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Institutional-Grid)**: Protocol, Cognitive, Infrastructure, and Execution layers.
+*   **[M.I.K.E. Persona Orchestration](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/MIKE-OGI-Framework)**: Coordinating 11 specialized agent personas via MCP.
 
-### Economics & Structure
-*   **[Token Economics](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Token-Economics)**: Incentive alignment and value capture models.
-*   **[Public Goods Funding](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Public-Goods-Funding)**: Mechanisms for hyper-certifiable impact assessment.
-*   **[Share Structure](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Share-Structure)**: Governance rights and equity distribution.
+### ⚖️ Governance & Safety
+*   **[Fiduciary Shield](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Fiduciary-Shield)**: Legal and technical guardrails for agentic actions.
+*   **[Institutional Grid](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Institutional-Grid)**: System alignment vs. model alignment.
+*   **[The Governance Engine](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Governance-Model)**: Oracle-based monitoring and Controller-enforced sanctions.
 
-### Implementation
-*   **[OpenClaw Integration](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/OpenClaw-Integration)**: Technical guide to the OpenClaw agentic engine.
+### 💰 Economics & Benefit Sharing
+*   **[Open Global Investment (OGI)](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Token-Economics)**: Democratizing AGI ownership.
+*   **[The Windfall Clause](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Public-Goods-Funding)**: Distributing astronomical proceeds to global public goods.
+*   **[Differentiated Share Structure](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Share-Structure)**: Balancing profit participation with ethical control.
+
+### 🚀 Builders & Investors
 *   **[Deployment Guide](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/Deployment)**: How to spin up a Copilot node.
+*   **[OpenClaw Integration](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/OpenClaw-Integration)**: Technical guide to the OpenClaw agentic engine.
+*   **[API Reference](https://github.com/AGI-Corporation/agi-governance-copilot/wiki/API-Reference)**: Machine-readable interaction patterns.
 
 ---
 
 ## 🎯 Our Mission
 To bridge the gap between human governance and automated efficiency, ensuring that the future of AGI is directed towards the greatest public benefit through transparent, certifiable, and robust institutional frameworks.
 
+### Join the Ecosystem
+*   **Builders**: Join the agentic web development. [mike@agicorp.network](mailto:mike@agicorp.network)
+*   **Investors**: Align with the OGI model. [x@agicorp.network](mailto:x@agicorp.network)
+*   **Visit**: [www.agicorp.network](http://www.agicorp.network)
+
 ---
-*For real-time updates and discussions, visit the [AGI Future Foundation](https://www.agifuturefoundation.org).*
+*For real-time updates and discussions, visit the [AGI Future Foundation](http://www.agicorp.network).*
