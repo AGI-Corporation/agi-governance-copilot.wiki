@@ -1,5 +1,4 @@
 # Deployment & Configuration Guide 🚀
-
 The AGI Governance Copilot is designed to be easily deployable on any Unix-based environment (Linux/macOS) and integrated with common DAO communication channels.
 
 ---
@@ -15,8 +14,8 @@ cd agi-governance-copilot
 ### 2. Set Up Virtual Environment
 ```bash
 python -m venv venv
-source venv/bin/activate  # macOS/Linux
-# .\venv\Scripts\activate  # Windows
+source venv/bin/activate # macOS/Linux
+# .\\venv\\Scripts\\activate # Windows
 ```
 
 ### 3. Install Dependencies
@@ -51,7 +50,6 @@ cp config/agent-config.example.yaml config/agent-config.yaml
 ---
 
 ## 🛠️ CLI Reference
-
 The `src/main.py` entrypoint provides the primary interface for manual governance tasks.
 
 ### Evaluate a Proposal
@@ -72,7 +70,6 @@ python src/main.py digest --since 7d --post-github
 ---
 
 ## 🤖 Integration (OpenClaw)
-
 To run the copilot as a background service integrated with Telegram or Discord, you can use the OpenClaw service runner:
 
 ```python
@@ -85,4 +82,34 @@ runner.run_telegram(token=os.getenv("TELEGRAM_BOT_TOKEN"))
 ```
 
 ---
+
+## 🎙️ Bodhi Voice Interface Integration
+The AGI Governance Copilot now supports real-time voice interaction via the **Bodhi Realtime Agent** framework. This allows governance stakeholders to interact with the copilot via voice for hands-free proposal review and real-time advisory.
+
+### 1. Install Bodhi Agent
+Follow the setup in the [Bodhi Realtime Agent](https://github.com/AGI-Corporation/bodhi_realtime_agent) repository.
+
+### 2. Connect to Copilot
+Enable the voice bridge in your `.env`:
+```bash
+BODHI_VOICE_BRIDGE=enabled
+BODHI_SERVER_URL=ws://localhost:8080
+```
+
+### 3. Start Voice Session
+```bash
+python src/main.py voice --listen
+```
+
+---
+
+## 📧 Contact & Support
+* **General:** [contact@agicorp.network](mailto:contact@agicorp.network)
+* **Technical (M.I.K.E.):** [mike@agicorp.network](mailto:mike@agicorp.network)
+* **Support:** [hello@maxhealth.tech](mailto:hello@maxhealth.tech)
+* **Website:** [www.agicorp.network](https://www.agicorp.network)
+* **Social:** [LinkedIn](https://www.linkedin.com/in/infogurus) | [X (Twitter)](https://x.com/idescidude)
+
+---
+
 *Back to [Wiki Home](Home)*
