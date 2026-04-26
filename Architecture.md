@@ -1,75 +1,44 @@
 # Technical Architecture 🏗️
 
-The AGI Governance Copilot is engineered as a robust, modular system that operationalizes fiduciary oversight through a multi-layered agentic stack.
+The AGI Governance Copilot is built on a 4-layer interoperability architecture designed for high-fidelity governance and decentralized coordination.
 
 ---
 
-## 🏛️ System Architecture Layers
+## 🏗️ The AGI Awakening Network
+The system operates across four critical layers of decentralized intelligence, as visualized in the **Awakening Network** blueprint.
 
-### 1. Interface Layer
-This layer handles all inbound and outbound communication with human stakeholders.
-- **Connectors**: Telegram Bot, Discord Webhook, GitHub Issues, and a local CLI.
-- **Function**: Ingests proposals (Markdown/JSON) and emits decision memos, risk alerts, and weekly digests.
+### Layer 1: Protocol Layer (Foundation)
+*   **W3C Decentralized Identifiers (DIDs)**: Self-sovereign agent identity and verification without central authorities.
+*   **Agent Network Protocol (ANP)**: The "HTTP of the Agentic Web," facilitating agent self-organization and collaboration.
+*   **Communication Protocols (MCP & ACP)**: Model Context Protocol (MCP) for context injection and Agent Communication Protocol (ACP) for shared language interfaces.
 
-### 2. Governance Brain (Agent Core)
-The central intelligence of the system, powered by **OpenClaw**.
-- **Agent Role**: Fiduciary Steward (Advisory).
-- **Context Injection**: Every prompt is dynamically constructed with the current **DAO Charter** and the **AGI Future Foundation PBC**'s Public Goods Principles.
-- **Logic**: Intent routing and policy evaluation via LLM (GPT-4o or Claude 3.5).
+### Layer 2: Cognitive Layer (Reasoning Core)
+*   **Hybrid Neural-Symbolic Reasoning**: Interprets raw data from ontologies and logic rule sets for transparent decisions.
+*   **OGI Framework Interconnect**: Provides macro design guidance and routes goals across specialized cognitive modules.
+*   **Cognitive Synergy**: Orchestrates different algorithms to achieve cross-domain generalization.
 
-### 3. Execution Tools (Skill Set)
-The modular tools used by the agent to perform specific governance tasks.
-- `evaluate_proposal`: 10-point fiduciary triage and Institutional Grid scoring.
-- `generate_impact_snapshot`: Accountability tracking and milestone verification.
-- `emit_governance_digest`: Information synthesis and reporting.
-- `ledger`: Append-only logging to the audit trail.
+### Layer 3: Memory & Infrastructure Layer (Scaling Backbone)
+*   **Multi-Blockchain Scaling**: Layer 1 public chains for global integrity and Layer 2/permissioned chains for high-throughput data.
+*   **The 33 W3 LLC Series**: A distributed network of distinct legal entities (Bio Health, Infrastructure, Web3 DAOs, etc.) capturing value while isolating risk.
+*   Decentralized Compute Clusters: Powering training and inference via clusters like Render, Aethir, and Io.net.
 
-### 4. Safety & Audit Layer (The "Mathematical Cage")
-The non-negotiable security boundary.
-- **Fiduciary Shield**: Hard-coded constraints in the agent configuration (e.g., `no_fund_transfers: true`).
-- **Governance Ledger**: A tamper-evident JSONL audit log where every input and output is hashed with SHA-256.
+### Layer 4: Execution Layer (Interaction Surface)
+*   **OfferNets Graph Matching**: A property graph exchange of goods and agents forming a decentralized economy.
+*   **Metaverse Testbed for Evaluation**: High-fidelity virtual environments with virtual agents and AGI capabilities.
+*   **On-Chain Autonomous Processes**: Ensuring auditability and consistency through logic reasoning engines and LLM orchestration.
 
 ---
 
-## 🔄 System Flow Diagram
-
-```mermaid
-sequenceDiagram
-    participant H as Human Steward / Proposer
-    participant I as Interface (GitHub/TG/Discord)
-    participant B as Governance Brain (OpenClaw)
-    participant T as Execution Tools
-    participant L as Governance Ledger (Audit)
-
-    H->>I: Submit Proposal
-    I->>B: Process Intent
-    B->>B: Load Policies (DAO Charter + AGI Principles)
-    B->>T: evaluate_proposal()
-    T->>B: Return Verdict & Reasoning
-    B->>L: Log tool call (Input/Output Hashes)
-    B->>I: Emit Decision Memo / Impact Card
-    I->>H: Review Draft recommendation
-```
+## 🤖 M.I.K.E. Orchestration
+M.I.K.E. (Master Intelligence & Knowledge Executive) coordinates the cognitive lifecycle:
+1.  **Task Initialization**: Knowledge scan and retrieval from multi-blockchain memory.
+2.  **Rapid Hypothesis Generation**: Neural "Fast" reasoning (LLM) grounded by Probabilistic Knowledge Units.
+3.  **Rigorous Validation**: Symbolic "Slow" reasoning transforms hypotheses into formal queries checked against known laws.
+4.  **Execution Loop**: Verified facts are appended to the Master Ledger as "Immutable Ground Truth."
 
 ---
 
-## 📊 Data Model & Schemas
-
-The system uses strictly typed Pydantic schemas to ensure consistency across the governance pipeline.
-
-### Impact Card Schema
-| Field | Type | Description |
-|---|---|---|
-| `verdict` | Enum | Pass, Revise, or Reject |
-| `score` | Float | Weighted average out of 5.0 |
-| `policy_references` | List[String] | Links to specific charter clauses |
-| `reasoning` | String | Detailed explanation of the recommendation |
-| `human_signoff_required` | Boolean | Always True (Hard constraint) |
+*For detailed contact info, visit [www.agicorp.network](http://www.agicorp.network) or contact [mike@agicorp.network](mailto:mike@agicorp.network).*
 
 ---
-
-## 🛠️ OpenClaw Integration
-This project is built to be natively compatible with the **OpenClaw Framework**. The `GovernanceCopilot` class implements the `Agent` interface, allowing it to be easily integrated into larger multi-agent systems or connected to any OpenClaw-supported communication channel.
-
----
-*For deployment instructions, see the [Deployment](Deployment) page.*
+*(Reference Diagram: AGI Awakening Network - 4-Layer Interoperability Architecture)*
