@@ -3,7 +3,90 @@
 > **"Tokens are not securities — they are governance rights, contribution receipts, and impact coordinates in a public goods economy."**
 > — AGI Future Foundation Token Design Principles
 
-The AGI Future Foundation's token ecosystem is purpose-built for **sustainable public goods funding**, **meritocratic governance**, and **transparent impact attribution** across the open-source AGI development community.
+The AGI Future Foundation's token ecosystem is purpose-built for **sustainable public goods funding**, **meritocratic governance**, and **transparent impact attribution** ac# Token Economics: W3T, CorpCoin & Impact Credits 💰⚡
+
+> **\"Tokens are not securities — they are governance rights, contribution receipts, and impact coordinates in a public goods economy.\"**
+> — AGI Future Foundation Token Design Principles
+
+The AGI Future Foundation's token ecosystem is purpose-built for **sustainable public goods funding**, **meritocratic governance**, and **transparent impact attribution** across the open-source AGI development community. Now featuring **Bodhi Voice-Interactive Staking** and realtime economic oversight.
+
+---
+
+## 🌐 Token Ecosystem Overview
+
+```mermaid
+graph TD
+    User((👤 User)) -- \"Voice Interaction\" --> Bodhi[\"🎙️ Bodhi Realtime Agent\"]
+    Bodhi -- \"Manage Assets\" --> ECO[\"🌐 AGI Token Ecosystem\"]
+    
+    ECO --> W3T[\"🔵 W3T (Governance)\"]
+    ECO --> CORP[\"🟢 CorpCoin (Revenue)\"]
+    ECO --> IPC[\"🟡 Impact Credits (Soulbound)\"]
+    
+    W3T -- \"Voice-Authorized Voting\" --> VOTE[\"Protocol Decisions\"]
+    CORP -- \"Realtime Payouts\" --> DIST[\"Revenue Distribution\"]
+    IPC -- \"Impact Tracking\" --> MIKE[\"🧠 M.I.K.E. Orchestration\"]
+```
+
+---
+
+## 🔵 W3T: Governance Token
+
+### Core Parameters
+| Parameter | Value |
+|-----------|-------|
+| **Total Supply** | 1,000,000,000 W3T |
+| **Governance Mechanism** | 1 token = 1 vote (Voice-Auth Optional) |
+| **Quorum Threshold** | 10% of circulating supply |
+| **Voting Period** | 7 days standard / 48hr emergency |
+
+### 🎙️ Bodhi Voice Governance
+The **Bodhi Realtime Agent** allows token holders to participate in governance via voice:
+- **Natural Language Voting:** \"Bodhi, vote YES on Proposal #42.\"
+- **Proposal Summarization:** Get realtime audio summaries of complex economic changes.
+- **Voice Staking:** Securely stake W3T and manage lockups using vocal biometric authorization.
+
+---
+
+## 🟢 CorpCoin: Revenue-Share Token
+
+### Revenue Flow Model
+```mermaid
+graph LR
+    REV[\"AGI Corp Revenue\"] --> SPLIT[\"Revenue Split\"]
+    SPLIT -- \"10%\" --> CORP[\"CorpCoin Pool\"]
+    CORP -- \"Buyback/Burn\" --> STAKERS[\"W3T Stakers\"]
+    
+    Bodhi -- \"Audit Revenue Logs\" --> MIKE
+    MIKE -- \"Verify Payouts\" --> LEDGER[\"N.O.V.A. Ledger\"]
+```
+
+---
+
+## 🟡 Impact Credits (IPC): Public Goods Currency
+
+### Design Philosophy
+Impact Credits are **non-transferable, soulbound tokens** that measure and weight real-world contributions.
+
+| Activity | IPC Earned | Validation |
+|----------|-----------|------------|
+| Merged open-source PR | 10-100 IPC | Automated + peer review |
+| Bodhi Voice Log Review | 25 IPC | Voice-print consensus |
+| Community Education | 10-50 IPC | Engagement metrics |
+
+---
+
+## 📧 Contact & Support
+* **General:** [contact@agicorp.network](mailto:contact@agicorp.network)
+* **Technical (M.I.K.E.):** [mike@agicorp.network](mailto:mike@agicorp.network)
+* **Support:** [hello@maxhealth.tech](mailto:hello@maxhealth.tech)
+* **Website:** [www.agicorp.network](https://www.agicorp.network)
+* **Social:** [LinkedIn](https://www.linkedin.com/in/infogurus) | [X (Twitter)](https://x.com/idescidude)
+
+---
+*See also: [Share Structure](Share-Structure) | [Governance Model](Governance-Model) | [Public Goods Funding](Public-Goods-Funding)*
+*Back to [Wiki Home](Home)*
+ross the open-source AGI development community.
 
 ---
 
