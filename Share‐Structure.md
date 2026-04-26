@@ -3,7 +3,85 @@
 > **"The dual-entity architecture separates mission from market — ensuring public goods are protected while enabling sustainable capital formation."**
 > — AGI Future Foundation Governance Blueprint
 
-The AGI Future Foundation operates through a **dual-entity legal structure**: a Delaware C-Corporation (**AGI Corporation**) and a Wyoming LLC (**W3 LLC**), each serving distinct but complementary roles in the open-source AGI governance ecosystem.
+The AGI Future Foundation operates through a **dual-entity legal structure**: a Delaware C-Corporation# Share Structure: AGI Corp & W3 LLC 🏛️⚖️
+
+> **\"The dual-entity architecture separates mission from market — ensuring public goods are protected while enabling sustainable capital formation.\"**
+> — AGI Future Foundation Governance Blueprint
+
+The AGI Future Foundation operates through a **dual-entity legal structure**: a Delaware C-Corporation (**AGI Corporation**) and a Wyoming LLC (**W3 LLC**), each serving distinct but complementary roles in the open-source AGI governance ecosystem. Now integrated with the **Bodhi Realtime Voice interface** for secure, high-assurance fiduciary authorization.
+
+---
+
+## 🏗️ Entity Architecture Overview
+
+```mermaid
+graph TD
+    Bodhi[\"🎙️ Bodhi Voice Auth\"] -- \"Voice-ID Verification\" --> FF[\"🌐 AGI Future Foundation\
+(Mission Entity)\"]
+    FF --> AGI[\"🏢 AGI Corporation\
+(Delaware C-Corp)\"]
+    FF --> W3[\"⚡ W3 LLC\
+(Wyoming LLC)\"]
+    
+    AGI -- \"Equity / SAFE\" --> INV[\"Institutional Investors\"]
+    W3 -- \"Tokens\" --> COM[\"Community Holders\"]
+    
+    Bodhi -- \"Realtime Oversight\" --> AGI
+    Bodhi -- \"Voice-Voting\" --> W3
+```
+
+---
+
+## 🏢 AGI Corporation (Delaware C-Corp)
+
+### Purpose
+The C-Corp entity anchors the **commercial and equity layer** of the Foundation — enabling traditional venture capital, institutional investment, and IP-protected software development.
+
+### Share Classes
+| Class | Holders | Rights | Voting |
+|-------|---------|--------|--------|
+| **Class A Common** | Founders, Core Team | Full economic rights | 1 vote/share (Voice-ID Verified) |
+| **Class B Common** | Employees, Advisors | Vesting schedule (4yr/1yr cliff) | 1 vote/share |
+| **Class A Preferred** | Seed / SAFE Investors | Liquidation preference 1x | Limited |
+| **Class B Preferred** | Series A Institutional | Full ratchet anti-dilution | Board seat eligibility |
+| **Treasury Reserve** | Foundation controlled | Ecosystem fund (15%) | Non-voting |
+
+---
+
+## ⚡ W3 LLC (Wyoming DAO LLC)
+
+### Purpose
+Wyoming's DAO LLC statute enables **on-chain governance** with legal personhood — bridging decentralized token holders with enforceable legal agreements.
+
+### Token Architecture
+| Token | Symbol | Supply | Function |
+|-------|--------|--------|----------|
+| **Governance Token** | W3T | 1,000,000,000 | Voting & staking (Voice-Auth Optional) |
+| **CorpCoin** | CORP | 100,000,000 | Revenue sharing |
+| **Impact Credits** | IPC | Unlimited (minted) | Quadratic funding weight |
+| **Contributor NFTs** | cNFT | Variable | Reputation & access |
+
+---
+
+## 🎙️ Bodhi Fiduciary Integration
+The **Bodhi Realtime Agent** provides the critical voice-authorization layer for high-impact financial and structural decisions:
+- **Board Resolutions:** Voice-print confirmation for all board-level equity issuances.
+- **DAO Multi-sig:** Real-time voice verification for treasury transfers >$100k.
+- **Parallel Oversight:** Human advisors can monitor entity transactions via the Bodhi dashboard with async sub-agent audits.
+
+---
+
+## 📧 Contact & Support
+* **General:** [contact@agicorp.network](mailto:contact@agicorp.network)
+* **Technical (M.I.K.E.):** [mike@agicorp.network](mailto:mike@agicorp.network)
+* **Support:** [hello@maxhealth.tech](mailto:hello@maxhealth.tech)
+* **Website:** [www.agicorp.network](https://www.agicorp.network)
+* **Social:** [LinkedIn](https://www.linkedin.com/in/infogurus) | [X (Twitter)](https://x.com/idescidude)
+
+---
+*See also: [Governance Model](Governance-Model) | [Token Economics](Token-Economics) | [Roadmap](Roadmap)*
+*Back to [Wiki Home](Home)*
+ (**AGI Corporation**) and a Wyoming LLC (**W3 LLC**), each serving distinct but complementary roles in the open-source AGI governance ecosystem.
 
 ---
 
