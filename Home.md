@@ -6,6 +6,12 @@ AGI Governance Copilot is an OpenClaw-powered agentic governance assistant desig
 
 ## 🗺️ Wiki Navigation
 
+### [Institutional Structure](AGI-Ecosystem)
+Detailed breakdown of the tri-layer governance model: AGI Future Foundation, w3 llc, and AGI Corp.
+- [AGI Ecosystem Layers](AGI-Ecosystem#structural-overview)
+- [The Windfall Clause](AGI-Ecosystem#layer-1-agi-future-foundation-california-pbc)
+- [2026 Project Portfolio](AGI-Ecosystem#2026-project-portfolio)
+
 ### [Core Frameworks](Governance-Model)
 Understand how we translate the **AGI Future Foundation PBC**'s Institutional AGI and Fiduciary Shield frameworks into binding AI policy overlays.
 - [Fiduciary Shield](Governance-Model#fiduciary-shield)
